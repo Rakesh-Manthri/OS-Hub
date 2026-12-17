@@ -19,40 +19,40 @@
     <style>
         :root {
             /* Claymorphism Matte Pastel Palette */
-            --clay-bg: #FFFFFF;
-            --clay-surface: #ffffff;
-            --clay-surface-soft: #F8FAFF;
+            --clay-bg: #faf8f3;
+            --clay-surface: #faf8f3;
+            --clay-surface-soft: #f6f2e4;
 
-            --primary-blue: #2563EB;
-            --primary-blue-light: #3B82F6;
-            --primary-blue-soft: #EFF6FF;
+            --primary-blue: #4f4f7a;
+            --primary-blue-light: #6f6f9a;
+            --primary-blue-soft: #e3e3ef;
 
-            --accent-pink: #2563EB;
-            --accent-pink-light: #3B82F6;
-            --accent-pink-soft: #EFF6FF;
+            --accent-pink: #4f4f7a;
+            --accent-pink-light: #6f6f9a;
+            --accent-pink-soft: #e3e3ef;
 
-            --accent-green: #16A34A;
-            --accent-green-light: #22C55E;
-            --accent-green-soft: #ECFDF5;
+            --accent-green: #5e7a5e;
+            --accent-green-light: #8aa88a;
+            --accent-green-soft: #e8efe6;
 
-            --accent-amber: #2563EB;
-            --accent-purple: #2563EB;
+            --accent-amber: #4f4f7a;
+            --accent-purple: #4f4f7a;
 
-            --text-main: #0A2540;
-            --text-muted: #52648A;
+            --text-main: #0e0f11;
+            --text-muted: #656458;
 
             /* Canonical Clay Shadows */
-            --clay-shadow-card: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            --clay-shadow-card: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
 
-            --clay-shadow-card-hover: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            --clay-shadow-card-hover: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
 
-            --clay-shadow-btn: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            --clay-shadow-btn: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
 
-            --clay-shadow-btn-hover: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            --clay-shadow-btn-hover: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
 
-            --clay-shadow-btn-pressed: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            --clay-shadow-btn-pressed: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
 
-            --clay-shadow-sunken: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            --clay-shadow-sunken: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
         }
 
         * {
@@ -84,24 +84,24 @@
         /* Plush Clay Panels & Cards */
         .glass-panel {
             background: var(--clay-surface);
-            border: 1px solid #DCE6F2;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            border: 1px solid #dedcce;
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             border-radius: 12px;
             transition: all 0.35s cubic-bezier(0.2, 0, 0, 1);
         }
 
         .glass-panel:hover {
-            box-shadow: 0 2px 4px rgba(10, 37, 64, 0.08), 0 10px 24px rgba(10, 37, 64, 0.09);
+            box-shadow: 0 2px 4px rgba(14,15,17, 0.08), 0 10px 24px rgba(14,15,17, 0.09);
         }
 
         .glass-nav {
-            background: #ffffff;
+            background: #faf8f3;
             border-radius: 0;
             margin: 0;
             max-width: none;
             padding: 0.85rem 2rem;
             border: none;
-            border-bottom: 1px solid #DCE6F2;
+            border-bottom: 1px solid #dedcce;
             box-shadow: none;
             position: sticky;
             top: 0;
@@ -109,7 +109,7 @@
         }
 
         .brand-icon {
-            background: #2563EB;
+            background: #4f4f7a;
             color: white;
             width: 44px;
             height: 44px;
@@ -118,33 +118,33 @@
             align-items: center;
             justify-content: center;
             font-size: 1.35rem;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
         }
 
                 .brand-text {
             font-weight: 800;
-            color: #0A2540;
+            color: #0e0f11;
             letter-spacing: -0.5px;
         }
 
         .glass-nav-toggler {
-            background: #F8FAFF;
-            border: 1px solid #DCE6F2;
+            background: #f6f2e4;
+            border: 1px solid #dedcce;
             border-radius: 10px;
             padding: 0.45rem 0.75rem;
-            color: #2563EB;
+            color: #4f4f7a;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
         }
 
         .glass-nav-toggler:hover, .glass-nav-toggler:focus {
             transform: translateY(-2px);
-            background: #ffffff;
-            color: #1D4ED8;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            background: #faf8f3;
+            color: #3d3d63;
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             outline: none;
         }
 
@@ -160,29 +160,29 @@
         }
 
         .nav-pills .nav-link:hover {
-            color: #2563EB;
-            background: #F8FAFF;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            color: #4f4f7a;
+            background: #f6f2e4;
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             transform: translateY(-2px);
         }
 
         .nav-pills .nav-link.active {
-            background: #2563EB;
+            background: #4f4f7a;
             color: white;
-            border: 1px solid #DCE6F2;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            border: 1px solid #dedcce;
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             transform: translateY(-2px);
         }
 
         /* Tactile Clay Buttons */
         .btn-glass-primary {
-            background: #2563EB;
+            background: #4f4f7a;
             color: white;
             border: none;
             border-radius: 10px;
             font-weight: 700;
             padding: 0.75rem 1.5rem;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             transition: all 0.25s cubic-bezier(0.2, 0, 0, 1);
             display: inline-flex;
             align-items: center;
@@ -191,20 +191,20 @@
         }
 
         .btn-glass-primary:hover {
-            background: #1D4ED8;
+            background: #3d3d63;
             color: white;
             transform: translateY(-2px);
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
         }
 
         .btn-glass-outline {
-            background: #F8FAFF;
-            border: 1px solid #DCE6F2;
+            background: #f6f2e4;
+            border: 1px solid #dedcce;
             color: var(--text-main);
             border-radius: 10px;
             font-weight: 700;
             padding: 0.65rem 1.25rem;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             transition: all 0.25s cubic-bezier(0.2, 0, 0, 1);
             display: inline-flex;
             align-items: center;
@@ -212,18 +212,18 @@
         }
 
         .btn-glass-outline:hover {
-            background: #ffffff;
+            background: #faf8f3;
             color: var(--primary-blue);
             transform: translateY(-2px);
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
         }
 
         /* Hero Card Header */
         .hero-banner {
             background: var(--clay-surface);
             border-radius: 12px;
-            border: 1px solid #DCE6F2;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            border: 1px solid #dedcce;
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             padding: 3rem 2.5rem;
             margin-bottom: 2.5rem;
             position: relative;
@@ -244,7 +244,7 @@
 
         .meta-pill {
             background: var(--clay-surface-soft);
-            border: 1px solid #DCE6F2;
+            border: 1px solid #dedcce;
             padding: 0.55rem 1.2rem;
             border-radius: 10px;
             font-size: 0.875rem;
@@ -252,7 +252,7 @@
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             color: var(--text-main);
         }
 
@@ -265,8 +265,8 @@
         .unit-card {
             background: var(--clay-surface);
             border-radius: 12px;
-            border: 1px solid #DCE6F2;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            border: 1px solid #dedcce;
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             padding: 2.25rem 2rem;
             margin-bottom: 2rem;
             transition: all 0.35s cubic-bezier(0.2, 0, 0, 1);
@@ -275,7 +275,7 @@
 
         .unit-card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 2px 4px rgba(10, 37, 64, 0.08), 0 10px 24px rgba(10, 37, 64, 0.09);
+            box-shadow: 0 2px 4px rgba(14,15,17, 0.08), 0 10px 24px rgba(14,15,17, 0.09);
         }
 
         .unit-badge {
@@ -289,19 +289,19 @@
             margin-bottom: 1rem;
         }
 
-        .unit-badge-1 { background: var(--primary-blue-soft); color: var(--primary-blue); border: 2px solid rgba(37, 99, 235, 0.2); }
-        .unit-badge-2 { background: var(--accent-green-soft); color: var(--accent-green); border: 2px solid rgba(34, 197, 94, 0.2); }
-        .unit-badge-3 { background: var(--accent-pink-soft); color: var(--accent-pink); border: 2px solid rgba(37, 99, 235, 0.2); }
-        .unit-badge-4 { background: #EFF6FF; color: var(--accent-amber); border: 2px solid rgba(37, 99, 235, 0.2); }
-        .unit-badge-5 { background: #EFF6FF; color: var(--accent-purple); border: 2px solid rgba(37, 99, 235, 0.2); }
+        .unit-badge-1 { background: var(--primary-blue-soft); color: var(--primary-blue); border: 2px solid rgba(79,79,122, 0.2); }
+        .unit-badge-2 { background: var(--accent-green-soft); color: var(--accent-green); border: 2px solid rgba(94,122,94, 0.2); }
+        .unit-badge-3 { background: var(--accent-pink-soft); color: var(--accent-pink); border: 2px solid rgba(79,79,122, 0.2); }
+        .unit-badge-4 { background: #e3e3ef; color: var(--accent-amber); border: 2px solid rgba(79,79,122, 0.2); }
+        .unit-badge-5 { background: #e3e3ef; color: var(--accent-purple); border: 2px solid rgba(79,79,122, 0.2); }
 
         .co-card {
             background: var(--clay-surface-soft);
             border-radius: 10px;
-            border: 1px solid #DCE6F2;
+            border: 1px solid #dedcce;
             padding: 1.25rem 1.5rem;
             height: 100%;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             transition: transform 0.25s ease;
         }
 
@@ -324,11 +324,11 @@
         /* CIE Score Boxes */
         .cie-metric-box {
             background: var(--clay-surface);
-            border: 1px solid #DCE6F2;
+            border: 1px solid #dedcce;
             border-radius: 12px;
             padding: 1.5rem 1.25rem;
             text-align: center;
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             height: 100%;
             transition: transform 0.2s ease;
         }
@@ -348,7 +348,7 @@
         /* Book Link Items */
         .resource-item {
             background: var(--clay-surface-soft);
-            border: 1px solid #DCE6F2;
+            border: 1px solid #dedcce;
             border-radius: 10px;
             padding: 1.1rem 1.35rem;
             margin-bottom: 0.85rem;
@@ -361,9 +361,9 @@
         }
 
         .resource-item:hover {
-            background: #ffffff;
+            background: #faf8f3;
             transform: translateX(4px);
-            box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+            box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             color: var(--primary-blue);
         }
 
@@ -388,17 +388,17 @@
                 padding: 0.55rem 1rem;
                 border-radius: 0;
                 border: none;
-                border-bottom: 1px solid #DCE6F2;
+                border-bottom: 1px solid #dedcce;
                 box-shadow: none;
             }
 
             .navbar-collapse {
-                background: #ffffff;
-                border: 2px solid rgba(37, 99, 235, 0.12);
+                background: #faf8f3;
+                border: 2px solid rgba(79,79,122, 0.12);
                 border-radius: 10px;
                 padding: 0.85rem;
                 margin-top: 0.75rem;
-                box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
+                box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
             }
 
             .nav-pills {
@@ -417,9 +417,9 @@
                 align-items: center;
                 font-size: 0.93rem;
                 margin: 0;
-                background: #F8FAFF;
-                box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
-                color: #3E4F6E;
+                background: #f6f2e4;
+                box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
+                color: #43443c;
                 border: 2px solid transparent;
                 transform: none !important;
             }
@@ -444,7 +444,7 @@
                 padding: 0.55rem 1rem;
                 border-radius: 0;
                 border: none;
-                border-bottom: 1px solid #DCE6F2;
+                border-bottom: 1px solid #dedcce;
                 box-shadow: none;
             }
 
@@ -465,18 +465,18 @@
                 display: none !important;
             }
             body {
-                background: #fff;
-                color: #0A2540;
+                background: #faf8f3;
+                color: #0e0f11;
             }
             .unit-card, .hero-banner {
-                box-shadow: 0 1px 2px rgba(10, 37, 64, 0.06), 0 4px 14px rgba(10, 37, 64, 0.05);
-                border: 1px solid #C7D6EE;
+                box-shadow: 0 1px 2px rgba(14,15,17, 0.06), 0 4px 14px rgba(14,15,17, 0.05);
+                border: 1px solid #c9c6b4;
             }
         }
     </style>
 </head>
 
-<body>
+<body class="kc">
     <!-- Ambient Animated Light Orbs -->
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg glass-nav sticky-top py-2 px-3 mb-4">
@@ -487,6 +487,7 @@
                 </div>
                 <div>
                     <span class="brand-text fs-4">OS Hub</span>
+                    <span class="brand-sub">Operating Systems Lab</span>
                 </div>
             </a>
 
@@ -709,7 +710,7 @@
                     <a href="lectures.html?unit=2" class="btn btn-sm btn-outline-success">
                         <i class="bi bi-collection-play me-1"></i> Lecture Slides (6 Decks)
                     </a>
-                    <a href="page_replacement.html" class="btn btn-sm btn-glass-primary" style="background: #22C55E;">
+                    <a href="page_replacement.html" class="btn btn-sm btn-glass-primary" style="background: #5e7a5e;">
                         <i class="bi bi-memory me-1"></i> Page Replacement Simulator
                     </a>
                 </div>
@@ -1107,13 +1108,13 @@
                     </p>
                     <div class="row g-3 mb-4">
                         <div class="col-12 col-md-6">
-                            <div class="p-3 rounded-4" style="background: rgba(67, 108, 245, 0.06); border: 1px solid rgba(67, 108, 245, 0.15);">
+                            <div class="p-3 rounded-4" style="background: rgba(79,79,122, 0.06); border: 1px solid rgba(79,79,122, 0.15);">
                                 <h6 class="fw-bold text-primary mb-2"><i class="bi bi-cpu me-1"></i> Interactive Simulators</h6>
                                 <p class="small text-muted mb-0">Visual execution, real-time comparisons, and C source code for CPU scheduling, paging, disk algorithms, memory allocation, deadlocks, and synchronization.</p>
                             </div>
                         </div>
                         <div class="col-12 col-md-6">
-                            <div class="p-3 rounded-4" style="background: rgba(46, 196, 145, 0.08); border: 1px solid rgba(46, 196, 145, 0.2);">
+                            <div class="p-3 rounded-4" style="background: rgba(94,122,94, 0.08); border: 1px solid rgba(94,122,94, 0.2);">
                                 <h6 class="fw-bold text-success mb-2"><i class="bi bi-journal-bookmark-fill me-1"></i> Academic Courseware</h6>
                                 <p class="small text-muted mb-0">26 pure PDF lecture decks with high-DPI rendering, slide scribble notes, and full 4-unit curriculum mapping (Course Code: U24PC540IT).</p>
                             </div>
@@ -1129,12 +1130,12 @@
     </div>
 
     <!-- Footer -->
-    <footer class="py-4 text-center text-muted small border-top bg-white">
+    <footer class="kc-footer text-center">
         <div class="container">
             <p class="mb-1"><strong>OS Hub</strong> &bull; Designed &amp; built by <strong>Rakesh Manthri</strong></p>
             <p class="mb-1">Academic Year 2025&ndash;2026</p>
             <p class="mb-1"><a href="https://vce.ac.in" target="_blank" rel="noopener">Vasavi College of Engineering</a></p>
-            <p class="mb-0">&copy; 2025&ndash;2026 Rakesh Manthri. All rights reserved.</p>
+            <p class="mb-0 kc-foot-mono">&copy; 2025&ndash;2026 RAKESH MANTHRI · ALL RIGHTS RESERVED</p>
         </div>
     </footer>
 

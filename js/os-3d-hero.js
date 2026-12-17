@@ -3,17 +3,17 @@
   'use strict';
 
   // ---- Palette (do not change) ----
-  var PRIMARY     = 0x2563EB;
-  var BLUE500     = 0x3B82F6;
-  var BLUE700     = 0x1D4ED8;
-  var INK         = 0x0A2540;
-  var INK2        = 0x081A30;
-  var GREEN       = 0x16A34A;
-  var GREEN_DARK  = 0x15803D;
-  var GREEN_BRIGHT= 0x22C55E;
-  var EMERALD     = 0x059669;
-  var TINT_BLUE   = 0xDBEAFE;
-  var TINT_GREEN  = 0xD1FAE5;
+  var PRIMARY     = 0xC26A4E;
+  var BLUE500     = 0xC8963E;
+  var BLUE700     = 0x4F4F7A;
+  var INK         = 0x0E0F11;
+  var INK2        = 0x26272A;
+  var GREEN       = 0x5E7A5E;
+  var GREEN_DARK  = 0x445944;
+  var GREEN_BRIGHT= 0x8AA88A;
+  var EMERALD     = 0x6F6F9A;
+  var TINT_BLUE   = 0xFAF8F3;
+  var TINT_GREEN  = 0xDEDCCE;
 
   function webglAvailable() {
     try {
